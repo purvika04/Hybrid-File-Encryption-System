@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# Typo duplicates (replaced by correct names)
+pipleline.py
+sha_utlis.py
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Temp encrypted/decrypted files
+*.henc
